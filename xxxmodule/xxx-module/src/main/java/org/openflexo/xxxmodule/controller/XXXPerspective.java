@@ -48,10 +48,6 @@ import org.openflexo.foundation.FlexoProject;
 import org.openflexo.foundation.fml.rt.FMLRTVirtualModelInstance;
 import org.openflexo.foundation.fml.rt.FlexoConceptInstance;
 import org.openflexo.module.FlexoModule.WelcomePanel;
-import org.openflexo.technologyadapter.gina.fml.FMLControlledFIBFlexoConceptInstanceNature;
-import org.openflexo.technologyadapter.gina.fml.FMLControlledFIBVirtualModelInstanceNature;
-import org.openflexo.technologyadapter.gina.view.FMLControlledFIBFlexoConceptInstanceModuleView;
-import org.openflexo.technologyadapter.gina.view.FMLControlledFIBVirtualModelInstanceModuleView;
 import org.openflexo.view.ModuleView;
 import org.openflexo.view.controller.FlexoController;
 import org.openflexo.view.controller.model.NaturePerspective;
@@ -172,17 +168,9 @@ public class XXXPerspective extends NaturePerspective<XXXProjectNature> {
 		}
 
 		if (object instanceof FMLRTVirtualModelInstance) {
-			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return new FMLControlledFIBVirtualModelInstanceModuleView((FMLRTVirtualModelInstance) object, getController(), this,
-						getController().getModuleLocales());
-			}
 		}
 
 		if (object instanceof FlexoConceptInstance) {
-			if (((FlexoConceptInstance) object).hasNature(FMLControlledFIBFlexoConceptInstanceNature.INSTANCE)) {
-				return new FMLControlledFIBFlexoConceptInstanceModuleView((FlexoConceptInstance) object, getController(), this,
-						getController().getModuleLocales());
-			}
 		}
 
 		// In all other cases...
@@ -202,15 +190,9 @@ public class XXXPerspective extends NaturePerspective<XXXProjectNature> {
 			return true;
 		}
 		if (object instanceof FMLRTVirtualModelInstance) {
-			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return true;
-			}
 			return false;
 		}
 		if (object instanceof FlexoConceptInstance) {
-			if (((FlexoConceptInstance) object).hasNature(FMLControlledFIBFlexoConceptInstanceNature.INSTANCE)) {
-				return true;
-			}
 		}
 		return super.hasModuleViewForObject(object);
 	}

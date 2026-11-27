@@ -29,7 +29,7 @@ import org.openflexo.icon.IconFactory;
 import org.openflexo.icon.IconLibrary;
 import org.openflexo.rm.Resource;
 import org.openflexo.rm.ResourceLocator;
-import org.openflexo.technologyadapter.gina.model.FMLFIBBindingFactory;
+import org.openflexo.fib.binding.FMLFIBBindingFactory;
 import org.openflexo.view.FIBModuleView;
 import org.openflexo.view.controller.FlexoController;
 import org.openflexo.view.controller.FlexoFIBController;

@@ -48,7 +48,7 @@ import org.openflexo.gina.model.FIBContainer;
 import org.openflexo.gina.model.widget.FIBBrowser;
 import org.openflexo.gina.swing.view.widget.JFIBBrowserWidget;
 import org.openflexo.rm.Resource;
-import org.openflexo.technologyadapter.gina.model.FMLFIBBindingFactory;
+import org.openflexo.fib.binding.FMLFIBBindingFactory;
 import org.openflexo.view.FIBBrowserView;
 import org.openflexo.view.controller.FlexoController;
 import org.openflexo.xxxmodule.XXXCst;
