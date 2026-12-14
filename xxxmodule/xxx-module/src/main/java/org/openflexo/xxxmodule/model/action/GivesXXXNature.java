@@ -186,7 +186,6 @@ public class GivesXXXNature extends GivesNatureAction<GivesXXXNature, XXXProject
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType
 				.makeNewEmbeddedAction(getFocusedObject().getVirtualModelInstanceRepository().getRootFolder(), null, this);
 		action.setNewVirtualModelInstanceName(XXXCst.XXX_VIEW_NAME);
-		action.setNewVirtualModelInstanceTitle(XXXCst.XXX_VIEW_NAME);
 		action.setVirtualModel(xxxVirtualModel);
 
 		CreationScheme xxxViewCreationScheme = (CreationScheme) xxxVirtualModel.getFlexoBehaviour("create");

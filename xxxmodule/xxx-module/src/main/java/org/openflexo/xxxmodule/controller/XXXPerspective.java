@@ -145,7 +145,7 @@ public class XXXPerspective extends NaturePerspective<XXXProjectNature> {
 			return null;
 		}
 		else if (object instanceof FMLRTVirtualModelInstance) {
-			return ((FMLRTVirtualModelInstance) object).getTitle();
+			return ((FMLRTVirtualModelInstance) object).getName();
 		}
 		else if (object instanceof FlexoConceptInstance) {
 			return ((FlexoConceptInstance) object).getStringRepresentation();
